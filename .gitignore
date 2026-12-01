@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.png
+*.stl
+*.step
+*.f3d
+.DS_Store
+Thumbs.db

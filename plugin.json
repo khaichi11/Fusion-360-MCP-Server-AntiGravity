@@ -1,0 +1,12 @@
+{
+  "name": "fusion-360",
+  "displayName": "Fusion 360",
+  "description": "Connects Antigravity to a local Autodesk Fusion 360 MCP server over Streamable HTTP so you can inspect, script, and automate CAD designs directly from chat.",
+  "version": "1.0.0",
+  "repository": "https://github.com/khaichi11/Fusion-360-MCP-Server-AntiGravity",
+  "suggestedPrompts": [
+    "Inspect the active Fusion 360 document and check timeline health",
+    "Create a parametric 3D-printable bracket with M4 mounting holes in Fusion 360",
+    "Capture a top and isometric screenshot of the current Fusion 360 assembly"
+  ]
+}
